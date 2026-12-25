@@ -1,0 +1,20 @@
+{
+  "name": "agentdojo_core",
+  "package": "agentdojo-core",
+  "version": "1.0.0",
+  "title": "مكتبة agentdojo_core للغة APL",
+  "description": "مكتبة agentdojo_core للغة APL. كلمات عربية للغة APL تلف حزمة agentdojo_core.",
+  "entry": "agentdojo_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agentdojo-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agentdojo_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agentdojo_core"
+}
